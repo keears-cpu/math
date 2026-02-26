@@ -8,7 +8,7 @@ This file provides context and instructions for AI assistants (e.g., Claude Code
 
 - **Repository:** `keears-cpu/math`
 - **Purpose:** Mathematics library / project (details TBD as code is added)
-- **Status:** Newly initialized — no source code has been committed yet.
+- **Status:** Initialized — `CLAUDE.md` committed; no source code yet.
 
 > Update this section once the project scope, language, and architecture are established.
 
@@ -18,8 +18,7 @@ This file provides context and instructions for AI assistants (e.g., Claude Code
 
 ```
 math/
-├── CLAUDE.md          # This file
-└── (source files TBD)
+└── CLAUDE.md          # This file (only committed file)
 ```
 
 As the project grows, this section should be updated to reflect the actual layout, e.g.:
@@ -41,7 +40,7 @@ math/
 ### Branch Naming
 
 - Feature/AI branches follow the pattern: `claude/<description>-<session-id>`
-- Example: `claude/claude-md-mm38v6k88g7e1fsw-QtyTh`
+- Example: `claude/claude-md-mm397ewcdhei7fn5-ffWf0`
 - Never push directly to `main` or `master` without an explicit pull request.
 
 ### Standard Git Operations
@@ -186,14 +185,14 @@ Key principles:
 
 Remote:
 ```
-http://local_proxy@127.0.0.1:49960/git/keears-cpu/math
+http://local_proxy@127.0.0.1:51322/git/keears-cpu/math
 ```
 
 ---
 
 ## Notes for AI Assistants
 
-1. **This repository is currently empty.** There is no source code to analyze yet. Update this file as the project evolves.
+1. **This repository has one commit** (`e80e876`): `CLAUDE.md` only. No source code yet. Update this file as the project evolves.
 2. **Always work on the designated feature branch** (`claude/...`). Never push to `main` without permission.
 3. **Do not guess URLs** or fabricate file paths — only reference files that exist.
 4. **Ask before destructive operations**: `git reset --hard`, `git push --force`, dropping tables, deleting files.
